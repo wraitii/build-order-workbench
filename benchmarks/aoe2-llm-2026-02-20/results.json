@@ -2,6 +2,18 @@
   "benchmarkDate": "2026-11-17",
   "rows": [
     {
+      "modelHarness": "GPT 6.3 astra",
+      "feudalTime": "06:15",
+      "castleTime": "13:50",
+      "archers10Time": "11:48",
+      "fletchingTime": "09:17",
+      "humanEvalScore": "S+",
+      "humanEvalComment": "Essentially the same build as the 6.2-sol one, but a bit better. Very optimal. I think at this point the model performance is mainly dependent on what they assume matters most in the benchmark.",
+      "cost": "~0.05$",
+      "hadTrouble": "-",
+      "buildLink": "#z=vVfBkpswDL3zFZ7peTNAYNvl2E7PPfQDGAMCPGtsapsk-_eVgSSAIcl2d3oLsZ70JEtPAAfKO2qYFCT0E9_3tJEtoaUBRXLZtBwMFIQWBypySHOqDYeUVuAVkJmnkkupiO-pjoMGQ6iE0MMfhomKUEUzRi-PQqqG8hTKkuUMRP7meV_I71wqe1hJyrWn8QmIYQ2QnLP8dRK5hK5AtI18w2rCb2p1ycMoykRKVV5jeqfAX7dSmIu1SUt8zmvkZ6n-akEQLJNGJ1XFQWlyrBlHdA0E_XSGZDYXTZjo_yuZ0vifpGrn_emggzH8gXGODC2BeDzgnYLUWpJO23L07jAbvBz15i1v42o9oEsmilQbqtAs1TVA60Bckxn2BmZi-68sT-HUQQE29b1HDYmTyHd4oPlYlaxjvEhr2WkYI15LF9oSC0K1ZhWWW16vJTUKQHvjyQWxXzPSLT2Kp6XpmrfN5JZgyjkplWyWLqxXC7jhapPNgDMkSOKY3K2NU5ozPEzCOZx3TYb8ctq0SyfB0kmJg6LNyP5q5m-zPiMMiVBY7vMOHo0ZbcccO9m2VjAPmVGlaP6qH00UJ_47Fa_kKGVh_8MqmpooKiq8SyqKfsQzbl02zNQ7h-W3MfyKgo0tsClxTlOdXsae6gekn6BZgZ-T8HmWbcMEZvnYzVZyAID19DWJP3RVvYfYTSAYEhjM5lHtGrDKRMxRonYWgEJbgDCoCQd4GsW6p6R3zvSsFG_KfkC_pf29OSISzUndaL7_EXByD--Lee3C9wXcyNBxOsRa2YrryHkJppvvvHjjT0Su1GZbR0EptqLmm_V1FnbYd2vNSjMUELWB6l4KRmXAPcZ0jRSwh-1V9PJh5cLe7s7Ox7ckju5P2GN9YshL4j8_MG2XzC0iCj8vfuAn-9AlsB8cXEwHbUZ3aYnlOQNfPsTD8RfdWEYL4yAJ9i7raFk2F7UtbbNcr3IYhEkQPrIk0TD8WEFmvvaPtMVScuBU007bkRg2zXtebq612tjbe3-pJPj10DjDODtd7NDJ-z3O4c9TayerH7FWyaLL---Yous_KexQ_ujt7RgLzezhZYFsfjhs9vIkv3GaXA3d9rrIvJBdhicZMyk9uYK_YXfjveDCbbUN737Oreqd9xc"
+    },
+    {
       "modelHarness": "GPT 6.2 sol (medium)",
       "feudalTime": "06:15",
       "castleTime": "14:06",
