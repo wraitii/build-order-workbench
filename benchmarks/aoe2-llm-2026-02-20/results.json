@@ -311,7 +311,7 @@
       "humanEvalComment": "Impressive for a 95B model. Stayed coherent at 300K tokens. Tried cheating slightly in two other runs.",
       "cost": "0.215$",
       "hadTrouble": "-",
-      "buildLink": ""
+      "buildLink": "#z=rVdNk6IwEL3zK1K117EKQR31tlVbe93D_gAqQgOpCYmbBHf895sAi5EkCjNzE339upt-_SFcMG2xIpyhJD7GcSQVPyNcKhAo582ZgoIC4eKCWQ5ZjqWikOEKogJOalVSzgWKI9FSkKAQ5pBE-oMirEJY4BPB4yPjosE0g7IkOQGWX6PoG_qdc2F-rDimMpL6CZAiDaCckvzN8lxCW2hr4_kByorPRo15KIEJy7DIa53e-zr2o4TOxWCyUj_ntY7PhPrrDMyECjlnvLkizAqkzVuTXISlJBVDF0Kpdi7QGimOpHZXVRREpgSAdECJD_SnhRbQqSW0yGreSkCtNG5HqzSaVscG2-a0bU6aN8fN2SFBqgaGphGlJqJSvxKphkBKwopMKiy0y0zWAP-putQ1t9aPuEZYofiYxA7he4JKwZtpll3ihmw07L3RVkB24lj4nUzyvqEt6wJggXWHdoJO-6A7ah2pAUXyjP-y1RTqq3Kr-KoPqJfbCO6jUvwvy3JgOppAJe26TR1iSoNvdCjcc9JgLgODVvsPLN7Q92qQko5bdoI_83NLu3ExuBmtt3fSa4jpFa_0Nn7pbYz_ive2EEjCprXdnbAQOH-TjsxfrAADnKOttxn0OxPEVHWZ7fYTtrs7W4WS49ptrNcOpAVqEOkxThzE3kZs9GgPOBoQWx9i2glWVA_xXVs5b8By_HTK7fwq2Tk6H386PCc9-EkPYdJ1_JxVY7y05vsg73oG7zrAuw7z7pHZ36slM0g3-89uuXbtbpq8IZToiX-99f5TCU-j6H17lvdAFNzuaEnooTPFpvMt5vCYmcGQfJph368_XcCsJLL-CEXqSGCR-fZz5g-6cCLs_tS6ZgKzyr1krOl8eLE55gR1N_-pkWFDVO3MkYB07wNzRDeciD3ZHdbhm96UgQ58zhi8ZcNHQF8DryA_wOY5Kb6EdlT6VzEOa2XOxWApo6-Ge9wPNbkhn1N5G8LuaKVFfNxsl09jY5n4VuvW48ILfJ0L7PfTLGQyG5nORm5mI32p65Nn65-KzmC9Ee1cbqdyE5NX18R5wROTvWvin_hw0TNA30qDyqw-maP8AB2817iVnWoH7JJ-f7CVPI2zQNPpMY2X4LuD9f6KsP7c_wM"
     },
     {
       "modelHarness": "GLM-5 + pi",
