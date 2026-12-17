@@ -1,5 +1,5 @@
 {
-  "benchmarkDate": "2026-11-17",
+  "benchmarkDate": "2026-12-17",
   "rows": [
     {
       "modelHarness": "GPT 6.3 astra",
@@ -96,6 +96,18 @@
       "cost": "0.085$",
       "hadTrouble": "-",
       "buildLink": "#z=rVdbcqMwEPznFKra71QBBmxzjT0ANYjBVkVIiSSyye13MNjGCFji7J-BVnfPS5LxA2QLTmjF4jAPw8A6_cagdmgY182bRIcVg-oDFMeCg3USCzhhUGHpXmqptWFhYFqJFh0DjXFAP5xQJwYGSgG3R6VNA7LAuhZcoOJfQfCL_ebadB9PGqQNLD0hc6JBxqXgryPlGtuKVnfKK6iRvzHqFoczIFQBhp8pvM8onEcZiqXDFDU98zP5CwJonX55b7HFgeRDSEk6hrW2C8DpP6rgqChvQQ-rhaoK68DQq8KeEd8GKGm2jqxS5s3XAC5bIavirFuLA-rGH5H4pBwz1GCtOKn7KpCS1UY3TFSSLGt2gW1h6g3J1mBRajCzpqc0Y_sbnQTgWJinERtnazFLBI7y9LAZvMvDdFskHXZ33Eyc5Ek2Jq4QF4nTPNlvxWZ5ctiEHXJ_S2_Cxh0k26akSnJorhGMgO6M6loeqkNNrW_dlC_1Cph24C6BU2j2ID3bvNk20b0nul8SPXjQwzLv8cFhQ6-nBo9Tg5Q-I9BOmaLQ06VXi8JR9O_cEGajduxrx2v4nY_freETH5-s4dMNwaVecDPFjDJfOVtT9hsl2q9U4TCpvyKPs8NByIndk-5XoEd69D0cV1fEfu_EK71D37pD-OU7R063hezz-FoY_9ScWXNZsgsfUlSCMcBfrZefpd2jO8R7FUZA72CYMTKW60_ir8KAOnkt9Bn358ZDljZTl7KLoxHu_H95f2J5jsGr8nA76ZkfsAt8o0h7Hv_-MrDdkZeGicJ8F7MntSdXqYWWfZ5waQhWGK8xRd64JZP5XMJlPi7qRmR-fO_AAZlM5-9-H52d2T4Di3fYDbvs6vH6E-b4WebF619_rRo2dj_PMf35-NYw_AU"
+    },
+    {
+      "modelHarness": "Mistral 5 Flash",
+      "feudalTime": "07:11",
+      "castleTime": "12:23",
+      "archers10Time": "15:10",
+      "fletchingTime": "10:35",
+      "humanEvalScore": "A+",
+      "humanEvalComment": "A solid strong build iteratively improved upon. Very similar style to deepseek. Model accidentally reverse-cheated by using 'on completed castle_age' trigger so I fixed it.",
+      "cost": "0.335$",
+      "hadTrouble": "-",
+      "buildLink": "#z=pVhBl5s4DL7zK_xej21mYkhIQk_d9vW2p-2dZ0AEvzGGtc2k2V-_cpjJEAyElFuIP32SJVmSDa9MNMzwShJ_Ha3XnjZVTVhuQJG0KmsBBjLCslcmU4hTpo2AmB3ByyAxq1xUlSJrTzUCNBjCKvA9_GG4PBKmWMLZ9VNWqmQihjznKQeZnj3vE_knrZRdPFZMaE_jFxDDSyCp4OlLR3MOTYbSVvMEqmNfF3Xdh1GMy5iptMDt_abrYZTCvVhMnON3WqB9b6Y2uENclXBiiQAimWkUE6u8qjKim7oWZ3IqOK6YAsiv7606jcwSPdBUjRbnJ-_fBhogOZdZrA1T6OhYFwA1abT1hLZqcCMYF3X2mCHriO5JKyQaBXFSMTWO3fpzsTTywy42AxjF-pG_m4sNIn8_F7uJ_APpOmTKEdsoCGeDw2gTzANjaH8w9UK-HSEif3MhyGfyF1OKpS-aNFJU6Qv5ecm-r6TAGIImtYIUMiDA0oLUeF4Si3ryWGOqVau0zbRXpMNkfN-_qU4yTkFizD1ds5NcMa35UZIrzlQkAaU4aK-_RLuLrZKk4SKLL0a9abii_S8fvwObj5K8EXZV9I55l-83JV0lpXVMX0efV-Ouj0eBGW0UXPmv-A3p72kzQ2p7Y0dyjcytLVtnj5j6LlXfgO0MA0JHKhyX6jvzau-g5o6RswVDN4LXtR25mxi7OY7aO1r3E1oPDvowgaZrB45_jRhCqQumo2D__vapk7SDTIGrNhgFu3lNN1MOcNOQ9rPhY8XNPhqOgt8L70DX7ENnpAp1cuVSRQe0Oibux9FuttDDKNp3k8VfT6Ht-LIarcMDArcO6wwQ2Bfasm85pOZ2RoreG0KOY4PGaUBmOLqI7EvrqFpxHGcM_w9bAzb9quRp6190q356P-ijk81NRERTYv6gQWV9t-621jzGX3KJpIP8mz6_3aIVeM-ifq3q2toPF8O-kauq7NdL1-4HSHeLpPeLpA-LpNtS9-fidJm4v0w8WCa-uSvezcrBsN1LxSmCw1KCNniLGOhiBv-W4RP5VeB5wuOFpwuUvb4wecTzpWvBcQ5-Dp4p-Xa58VzOXMKELQv2iHPVlsfLaMq4-ChRzsVvpIi0N6lzfFHpjGSdEdTpJCNZcEdfIuxIVHJT9JWFs2pi7_43owUeplrgH9PaHjZB20uHWy_3-CdDQINODKhT1yePYsfXrb6Ba_Ese_0H7O3mDL0T03leuo1NOE_YHxQO5gkHg8LUPiGwVyDfLyMGuTwaJJBf3h-Kt6eMr-hkbJhVygzYDZ8Q9GzPOuFlCRnHv8W5fZ15srfcfbR1B6TuNDUCoc4MNf6SMqcBzhce6n8PSA_0rwekt4PF9wGCcCnBbinBcBN8gGBR9Pxu9P4H"
     },
     {
       "modelHarness": "Amazon Ergo 1",
@@ -288,6 +300,18 @@
       "cost": "~30c",
       "hadTrouble": "-",
       "buildLink": "#z=zVjNbttGEL7rKQYoikpQhIiUJdlyfXDrpC0SFEXiFu2JWJErcRGSq3CX_nmBPkB77dPlSTqzu6JILhXL6aU305yZ75vZmW-H4ncsq5gWsoBwuppOB0rLHbCN5iXEMt9lXPMEWHLHiphHMVM64xHb8kHC13qyyaQsYTooq4wrroFJHg7wDy2KLbCSrQWrHwtZ5iyL-GYjYsGL-HEw-Arex7Kkl1vJMjVQ-MRBi5xDnIn4QwN5w6sEvQn5M1YNfk2rOg9dMlFErIxTTO8hmPZblZgL2UQbfI5T5EdUr66u4Ob63Ru4_uEVPTj6lYaNKBIFSrOSqqZSzneXwJQS28L-lzK8E5kCiSStAfAHobBgRQJZhRTWkpWDjxWvuAkXuWiRNa4UhVCEhjnikZWPA1ZpObEeNi1EyDDz0llreV9EMS8wymDQPdAeDEe4jhJgBMv1S7zD_-Q9e5a3LQKVMaIy9lYLD-v7FKtkq51wjGkjcxanpvrmjQd3iNpAMe69Z9LnbaxP8UaOv4kMzlaQykpxGO5wFGO2G4FOedGqR12pMxd5XYksiayfjd0wMe6uxnVhHdp8hazyNdFm-c6a3kuZdIHmLSDrEhmXDty8C7fBEVPa4SlYTJarXoSF1waLhnvHeOkZLz0sON9X8nj9zp-u3_nn6qfgYhJMV_3BLzySF93GPozb1J_AqXdaQbCCHN9DgQoFeASl4AqGCSs_kOpFJg1kryBwXeNsPLiglbiJ2ckbTTqJ72PtyYSro-FDP5uwE-LNqz_g9U-_r6wqGgZCGT76BRh1M9xgw8pcOXIiyfhLhXq33WYWT2Gk2xQdeaFwuhS2gEys2uqUaezq4hsr0baSL2mYX5oZ3ErTMia8KJTmLPEmuFGehuDa_5Jnt2ibUuZQE4x0yZESsa6LNqMTLMjJTM8wLjnTaLSVBqjgWA97sbkTpBdefWed46OAveOIlp1TrIFqSmetOenFO0FnAk9oukjYlfNJsFj1Q8z9lpm3o3Q9fMUIFv0ZLlsZ9qlPsDwhw-UT2hacT4KLfnULzn2y58f1LfC1I7jwFQ53NlizsmTxh34ZCC9xMNga1zOwa88jlKzY8tHxSoTTViXq8J1ioNnRYrylS1bxWOLUmcvzniw3osSVJ-FmtPaS4R6d3YlXuSl2GEzC8IjyhoG_kXgLzeGVr1Zh6GkvgVlFctfzQqfuT8wcZnNw97WphdBG0k3N1ejFZ64ghHqy84jOkUvovVnYD9p0_fONlQ-wOzOgCN4Z-jDMKzyANR4Ny2lrFFuMPerhQx8Bk6ML5tEEepZ1tzi_fvXrzfXb1upMtI2CNnDMTeBor_kWRRmG96S91Fi48uHWvMPUhM4eR55U--heHgfdJgq_uOM6nKH7MjDpUv2HZ_alugrnZPoC711Ems3GxjwM6Z4Zm_Yc74_6FF5Pnre5Ruw8HZ-yG1nhYE_W2GrswSYwDqdfm6HGKdf-NnuUSv3Jk5iYEcaMKKal1dj2CPc7MwRhW1AUjGGdkVDkAudieIUGB5iGIhFN-50GhL8reck_PrtqDjsy2M-v3v8arVHGL2mL1_uvVnwLSkqyah5NIgu_MzzkTl_Un8KO0sGSIK8PI-bGwFJltDa1u2RI7lmtPqRObuBToU9qA0-X3NRaYq2jMp99Rgv3HWfC24vIue2xkJoWOYXImU5HK2p0iYVwvK3-1MqAtG8vW4GUKSzcjmdz2knPIKefFnaIYLvGvCU3NBgHZ9Or23GwnCMqFQmvCno_Ir6WabCYuiKSA3z68699_OBiri67oBgKvrUv4dM_f3t1bFWqrdaNH00Q_kdZKvoxBDuuNLNqNPpR8IyuaKn0JV49YqPrjw-7asvmTvccwUkJL3J49ghp2z6pEboLUtC3Lj4vROjtj--4qvC2NGXYqxjc04jQWm_TF4Vr4mf27xPfEea74V8"
+    },
+    {
+      "modelHarness": "Mistral 5 Nano",
+      "feudalTime": "06:33",
+      "castleTime": "17:44",
+      "archers10Time": "18:49",
+      "fletchingTime": "13:01",
+      "humanEvalScore": "C+",
+      "humanEvalComment": "Impressive for a 95B model. Stayed coherent at 300K tokens. Tried cheating slightly in two other runs.",
+      "cost": "0.215$",
+      "hadTrouble": "-",
+      "buildLink": ""
     },
     {
       "modelHarness": "GLM-5 + pi",
